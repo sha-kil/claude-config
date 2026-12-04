@@ -1,0 +1,13 @@
+# Ignore everything in the root directory
+/*
+
+# Whitelist specific root files and entire folders
+!.gitignore
+!README.md
+
+# Allow Git to enter the parent directory
+!/skills/
+# Ignore everything inside the parent directory by default
+/skills/*
+# Whitelist only the specific sub-directory (and everything inside it)
+!/skills/pre-commit-review/
