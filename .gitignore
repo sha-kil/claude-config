@@ -5,6 +5,7 @@
 !.gitignore
 !README.md
 !GOOD_PRACTICES.md
+!REVIEW.md
 
 # Allow Git to enter the parent directory
 !/skills/
