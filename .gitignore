@@ -4,6 +4,7 @@
 # Whitelist specific root files and entire folders
 !.gitignore
 !README.md
+!GOOD_PRACTICES.md
 
 # Allow Git to enter the parent directory
 !/skills/
@@ -11,3 +12,4 @@
 /skills/*
 # Whitelist only the specific sub-directory (and everything inside it)
 !/skills/pre-commit-review/
+!/skills/ensure-good-practices/

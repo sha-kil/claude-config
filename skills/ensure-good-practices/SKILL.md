@@ -1,0 +1,1 @@
+/home/shakil/.claude/GOOD_PRACTICES.md
